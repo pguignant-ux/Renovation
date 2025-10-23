@@ -1,0 +1,24 @@
+.liens_nav {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.liens_nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    text-transform: uppercase;
+
+}
+
+.liens_nav li {
+    border-right: 1px solid white;
+    padding-right: 20px;
+}
+
+.liens_nav li:hover {
+    color: yellow;
+    scale: (1.1);
+    transition: all 0.3s ease;
+}
