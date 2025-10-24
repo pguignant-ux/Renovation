@@ -1,0 +1,14 @@
+.bannier {
+  width: 1500px;
+  height: 1000px;
+}
+
+.bannier_in {
+  background-image: url(/assets/img/PHOTO-BUEAU.jpg);
+  width: 97%;
+  height: 500px;
+  background-color: red;
+  background-size: cover;
+}
+
+/*# sourceMappingURL=bannier_in.css.map */

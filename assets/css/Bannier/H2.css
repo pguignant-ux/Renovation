@@ -1,0 +1,26 @@
+.bannier_in {
+  display: flex;
+  flex-direction: column;
+}
+.bannier_in h2 {
+  position: relative;
+  top: 195px;
+  margin: 0 0 0 135px;
+  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 2rem;
+}
+.bannier_in .bannier_h2_1 {
+  color: white;
+  font-family: "roboto", sans-serif;
+  padding: 0;
+  letter-spacing: 3px;
+}
+.bannier_in .bannier_h2_2 {
+  color: #ffff00;
+  font-family: "roboto", sans-serif;
+  margin: 0;
+  font-weight: 500;
+}
+
+/*# sourceMappingURL=H2.css.map */
