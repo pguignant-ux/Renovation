@@ -12,12 +12,12 @@
 }
 
 .liens_nav li {
-  border-right: 1px solid white;
+  border-right: 1px solid #FFFFFF;
   padding-right: 20px;
 }
 
 .liens_nav li:hover {
-  color: yellow;
+  color: y #FFFF00;
   scale: 1.1;
   transition: all 0.3s ease;
 }
