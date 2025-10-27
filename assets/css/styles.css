@@ -1,73 +1,17 @@
-.liens_nav {
-  display: flex;
-  align-items: center;
-  color: white;
-}
+/* Error: Expected string.
+ *   ,
+ * 2 | @use: '../page/_variable';
+ *   |     ^
+ *   '
+ *   assets\scss\styles.scss 2:5  root stylesheet */
 
-.liens_nav ul {
-  display: flex;
-  gap: 25px;
-  list-style: none;
-  text-transform: uppercase;
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Expected string.\a   \2577 \a 2 \2502  @use: '../page/_variable';\a   \2502      ^\a   \2575 \a   assets\\scss\\styles.scss 2:5  root stylesheet";
 }
-
-.liens_nav li {
-  border-right: 1px solid #FFFFFF;
-  padding-right: 20px;
-}
-
-.liens_nav li:hover {
-  color: y #FFFF00;
-  scale: 1.1;
-  transition: all 0.3s ease;
-}
-
-#header {
-  background-color: #0f056b;
-}
-
-.icones {
-  display: flex;
-  justify-content: space-between;
-  padding: 0 150px 0 150px;
-}
-
-.bannier {
-  width: 1500px;
-  height: 1000px;
-}
-
-.bannier_in {
-  background-image: url(/assets/img/PHOTO-BUEAU.jpg);
-  width: 97%;
-  height: 500px;
-  background-color: red;
-  background-size: cover;
-}
-
-.bannier_in {
-  display: flex;
-  flex-direction: column;
-}
-.bannier_in h2 {
-  position: relative;
-  top: 195px;
-  margin: 0 0 0 135px;
-  text-transform: uppercase;
-  font-weight: 300;
-  font-size: 2rem;
-}
-.bannier_in .bannier_h2_1 {
-  color: white;
-  font-family: "roboto", sans-serif;
-  padding: 0;
-  letter-spacing: 3px;
-}
-.bannier_in .bannier_h2_2 {
-  color: #ffff00;
-  font-family: "roboto", sans-serif;
-  margin: 0;
-  font-weight: 500;
-}
-
-/*# sourceMappingURL=styles.css.map */
