@@ -1,5 +1,6 @@
 //* logo + backround*//
+@use '../page/variable' as vari;
 
 header {
-    background-color: $back_color;
+    background-color: vari.$back_color;
 }

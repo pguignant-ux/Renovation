@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":["../scss/layout/_header.scss"],"names":[],"mappings":"AAEA;EACI","file":"styles.css"}
+{"version":3,"sourceRoot":"","sources":["../scss/layout/_header.scss","../scss/page/_variable.scss"],"names":[],"mappings":"AAGA;EACI,kBCJS","file":"styles.css"}
